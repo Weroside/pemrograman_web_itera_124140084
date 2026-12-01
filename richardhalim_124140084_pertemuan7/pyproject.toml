@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "katalog-paw"
+version = "1.0.0"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["katalog"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
