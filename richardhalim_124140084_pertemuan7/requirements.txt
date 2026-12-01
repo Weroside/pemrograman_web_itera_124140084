@@ -1,0 +1,9 @@
+pyramid>=2,<3
+SQLAlchemy>=2,<3
+alembic>=1.13,<2
+marshmallow>=3.19,<4
+psycopg2-binary>=2.9.10
+python-dotenv>=1
+waitress>=3
+pytest>=7
+WebTest>=3
